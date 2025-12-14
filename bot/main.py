@@ -11,7 +11,6 @@ load_dotenv()
 TOKEN = os.getenv("DISCORD_TOKEN")
 
 # Intents: allow reading message content
-
 intents = discord.Intents.default()
 intents.message_content = True
 
